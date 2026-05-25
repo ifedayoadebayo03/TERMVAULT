@@ -1,0 +1,8 @@
+{
+  "name": "TermVault",
+  "description": "TUI-style Password Manager with strong cryptography, TOTP, and a terminal aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
